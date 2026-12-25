@@ -1,0 +1,49 @@
+{
+  "heroes": [
+    {
+      "id": 1,
+      "name": "First Hero",
+      "description": "Ranked number one!",
+      "element": "fire"
+    },
+    {
+      "id": 2,
+      "name": "Unknown Hero",
+      "description": "Lurking in the shadows",
+      "element": "wind"
+    },
+    {
+      "id": 3,
+      "name": "Sea Hero",
+      "description": "Like Aquaman, but not from DC",
+      "element": "water"
+    }
+  ],
+  "filters": [
+    {
+      "name": "All",
+      "value": "all",
+      "className": "btn-dark"
+    },
+    {
+      "name": "Fire",
+      "value": "fire",
+      "className": "btn-danger"
+    },
+    {
+      "name": "Water",
+      "value": "water",
+      "className": "btn-primary"
+    },
+    {
+      "name": "Wind",
+      "value": "wind",
+      "className": "btn-success"
+    },
+    {
+      "name": "Earth",
+      "value": "earth",
+      "className": "btn-secondary"
+    }
+  ]
+}
